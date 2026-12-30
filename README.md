@@ -1,4 +1,5 @@
 # discrete-scale-birefringence#
+10.5281/zenodo.25773224
 Discrete Scale-Invariant Duality and Parity-Violating Vacuum Propagation
 
 **Author:** Alfred Parker Johnson  
